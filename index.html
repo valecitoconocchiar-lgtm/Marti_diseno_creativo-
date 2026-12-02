@@ -3,42 +3,129 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Sitio web de Marti Diseño Creativo." />
-    <meta name="theme-color" content="#ffffff" />
-    <title>Marti Diseño Creativo</title>
+    <meta name="description" content="Papelería y productos personalizados hechos con cariño en Justiniano Posse. Descubrí el catálogo navideño de Marti Diseño Creativo." />
+    <meta name="theme-color" content="#f6dce1" />
+    <title>Marti Diseño Creativo | Navidad hecha con cariño</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href="#inicio" aria-label="Marti Diseño Creativo, inicio">
-        Marti <span>Diseño Creativo</span>
+        <span class="brand-mark" aria-hidden="true">m<span>✳</span></span>
+        <span class="brand-name">Marti <b>Diseño Creativo</b></span>
       </a>
-      <nav aria-label="Navegación principal">
-        <a href="#proyecto">El proyecto</a>
-        <a href="#contacto">Contacto</a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+      <nav id="main-nav" aria-label="Navegación principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#historia">Mi Historia</a>
+        <a class="nav-contact" href="#contacto">Contacto <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
     <main id="inicio">
-      <section class="intro" aria-labelledby="page-title">
-        <p class="eyebrow">Un espacio creativo en construcción</p>
-        <h1 id="page-title">Pronto vas a conocer<br />algo hecho con mucho cariño.</h1>
-        <p class="intro-copy">Estamos preparando este sitio. Muy pronto vas a encontrar acá todos los detalles.</p>
-        <a class="button" href="#contacto">Hablemos</a>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-wash"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="sparkle">✳</span> Una Navidad hecha a tu manera</p>
+          <h1 id="hero-title">Pequeños detalles,<br /><em>grandes momentos.</em></h1>
+          <p class="hero-copy">Papelería y regalos personalizados para llenar de magia tus celebraciones.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#catalogo">Ver Catálogo <span aria-hidden="true">↓</span></a>
+            <a class="button button-outline" href="#destacados">Destacados <span aria-hidden="true">✦</span></a>
+          </div>
+          <div class="hero-note"><span class="note-line"></span> Diseñado con cariño en Justiniano Posse</div>
+        </div>
+        <div class="hero-stamp" aria-hidden="true"><span>Navidad</span><b>con amor</b><i>✳</i></div>
+        <a class="scroll-cue" href="#catalogo" aria-label="Bajar al catálogo">↓</a>
       </section>
 
-      <section class="about" id="proyecto" aria-labelledby="about-title">
-        <p class="eyebrow">La idea</p>
-        <h2 id="about-title">Diseño con personalidad.</h2>
-        <p>Este espacio se va a transformar en la web que imaginás. Cuando me compartas tus indicaciones, imágenes y contenido, lo diseñamos a tu medida.</p>
+      <section class="welcome section-wrap" id="destacados">
+        <div class="welcome-copy">
+          <p class="eyebrow">Hecho especialmente para vos</p>
+          <h2>Una Navidad más <em>personal.</em></h2>
+          <p>Cada pieza se prepara con dedicación para que regalar, decorar y celebrar se sienta todavía más especial.</p>
+        </div>
+        <div class="welcome-card">
+          <span class="welcome-star" aria-hidden="true">✳</span>
+          <p>Creaciones únicas<br />para momentos<br /><em>inolvidables.</em></p>
+          <span class="card-caption">MARTI DISEÑO CREATIVO · DESDE EL CORAZÓN</span>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="catalogo" aria-labelledby="catalog-title">
+        <div class="catalog-frame frame-top" aria-hidden="true"><span>✦</span><span>✳</span><span>✦</span></div>
+        <div class="catalog-inner">
+          <div class="section-heading">
+            <p class="eyebrow">La colección de temporada</p>
+            <h2 id="catalog-title">Catálogo <em>Navideño</em></h2>
+            <p>Elegí tus favoritos y consultame por WhatsApp. Cada detalle puede tener tu toque.</p>
+          </div>
+          <div class="category-tabs" role="group" aria-label="Filtrar catálogo por categoría">
+            <button class="category-tab is-active" type="button" data-category="all" aria-pressed="true">Ver todo</button>
+            <button class="category-tab" type="button" data-category="velitas" aria-pressed="false">Velitas</button>
+            <button class="category-tab" type="button" data-category="tarjetas" aria-pressed="false">Tarjetas de Navidad</button>
+            <button class="category-tab" type="button" data-category="esferas" aria-pressed="false">Esferas de Navidad</button>
+          </div>
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+          <p class="catalog-note"><span>✳</span> Catálogo en preparación: pronto vas a encontrar acá todos los diseños, colores y precios.</p>
+        </div>
+        <div class="catalog-frame frame-bottom" aria-hidden="true"><span>✦</span><span>✳</span><span>✦</span></div>
+      </section>
+
+      <section class="story-section" id="historia" aria-labelledby="story-title">
+        <div class="story-heading">
+          <p class="eyebrow">Detrás de cada detalle</p>
+          <h2 id="story-title">Mi Historia</h2>
+          <p>Un poquito de lo que inspira cada creación.</p>
+        </div>
+        <div class="letter-scene" id="letter-scene">
+          <button class="letter" id="letter" type="button" aria-expanded="false" aria-controls="letter-message" aria-label="Abrir carta de Mi Historia">
+            <span class="letter-back"></span>
+            <span class="letter-paper" id="letter-message">
+              <span class="letter-flower" aria-hidden="true">✳</span>
+              <span class="letter-kicker">CON CARIÑO, DAI</span>
+              <span class="letter-title">Mi historia</span>
+              <span class="letter-body"><b>Hola, soy Dai.</b><br />Diseño con intención.<br /><br />Marti Diseño Creativo nace de una pasión sencilla: crear cosas lindas con papel y transformar ideas en recuerdos que se puedan tocar, compartir y guardar. Desde mi taller en Justiniano Posse diseño piezas personalizadas para celebraciones, regalos y pequeños emprendimientos.<br /><br />Cada encargo es una oportunidad para escuchar, cuidar los detalles y crear algo especial para vos.</span>
+              <span class="letter-signature">Dai <i>♡</i></span>
+            </span>
+            <span class="letter-flap"></span>
+            <span class="letter-seal" aria-hidden="true">m</span>
+            <span class="letter-hint">Tocá para abrir <span aria-hidden="true">↗</span></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="howto-section" aria-labelledby="howto-title">
+        <div class="section-heading">
+          <p class="eyebrow">Fácil y con cariño</p>
+          <h2 id="howto-title">¿Cómo <em>encargar?</em></h2>
+          <p>Tu idea, unos mensajitos y nos ponemos manos a la obra.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><span class="step-number">01</span><h3>Elegí tus favoritos</h3><p>Explorá el catálogo y encontrá el detalle ideal.</p></article>
+          <article class="step"><span class="step-number">02</span><h3>Contame tu idea</h3><p>Escribime por WhatsApp con el producto, colores y personalización que imaginás.</p></article>
+          <article class="step"><span class="step-number">03</span><h3>Lo hacemos realidad</h3><p>Confirmamos detalles y coordinamos tu pedido de forma personalizada.</p></article>
+        </div>
+        <a class="button button-primary howto-cta" href="https://wa.me/5493537664270?text=Hola%20Dai%2C%20quiero%20hacer%20una%20consulta%20sobre%20el%20cat%C3%A1logo%20navide%C3%B1o." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp <span aria-hidden="true">↗</span></a>
       </section>
     </main>
 
     <footer id="contacto">
-      <p>¿Tenés una idea en mente?</p>
-      <a href="mailto:hola@martidiseno.com">Escribime</a>
-      <small>© <span id="year"></span> Marti Diseño Creativo</small>
+      <div class="footer-main">
+        <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">m<span>✳</span></span><span class="brand-name">Marti <b>Diseño Creativo</b></span></a>
+        <p>Detalles hechos con intención,<br />para guardar en el corazón.</p>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/martidiseno.creativo/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+          <a href="https://wa.me/5493537664270" target="_blank" rel="noopener noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>Marti Diseño Creativo</span><span>Justiniano Posse, Córdoba · © 2026 Marti Diseño Creativo</span></div>
     </footer>
+    <a class="whatsapp-float" href="https://wa.me/5493537664270?text=Hola%20Dai%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp">☏</a>
   </body>
 </html>

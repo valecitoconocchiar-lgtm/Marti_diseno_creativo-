@@ -1,19 +1,20 @@
 # Marti Diseño Creativo
 
-Sitio web inicial, liviano y adaptable a móviles. Está hecho con HTML, CSS y JavaScript sin dependencias, así que se puede personalizar fácilmente cuando definamos el diseño y el contenido.
+Sitio web responsive en español para el catálogo navideño de Marti Diseño Creativo. Construido con HTML, CSS y JavaScript sin dependencias de compilación.
 
 ## Archivos
 
-- `index.html`: estructura y contenido inicial en español.
-- `styles.css`: estilos responsive y variables de color.
-- `script.js`: pequeñas mejoras de interacción.
+- `index.html`: portada, catálogo, historia, guía de compra y contacto.
+- `styles.css`: identidad visual, diseño adaptable y animación de la carta.
+- `script.js`: filtros de categorías, menú móvil y carta interactiva.
+- `favicon.svg`: ícono provisional de la pestaña.
 
-## Probar localmente
+## Pendiente de completar
 
-Abrí `index.html` en un navegador. Para desarrollo, también podés usar cualquier servidor estático local.
+Las categorías del catálogo ya están preparadas (Velitas, Tarjetas de Navidad y Esferas de Navidad), pero las fichas, opciones de color y precios quedan como espacios provisionales hasta recibir el detalle real de cada producto.
+
+El diseño busca usar el fondo navideño compartido en `assets/fondo-navidad.jpg`. Agregá la imagen con ese nombre y ruta para que aparezca en la portada; mientras tanto, se muestra un fondo de color como alternativa. El logo enviado también se debe incorporar como archivo cuando esté disponible en el repositorio.
 
 ## Publicar con GitHub Pages
 
-En GitHub, entrá a **Settings → Pages**, elegí **Deploy from a branch**, seleccioná `main` y la carpeta `/ (root)`, y guardá. GitHub Pages publicará el sitio desde estos archivos.
-
-El contenido, la paleta, las imágenes y las secciones actuales son una base provisoria: los ajustaremos con tus indicaciones.
+En GitHub: **Settings → Pages → Deploy from a branch → `main` → `/ (root)**.
