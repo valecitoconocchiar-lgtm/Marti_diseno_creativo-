@@ -1,0 +1,67 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #242323;
+  background: #fffdfb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --accent: #d66b55;
+  --muted: #716c68;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { min-width: 320px; margin: 0; }
+a { color: inherit; }
+
+.site-header {
+  width: min(1120px, calc(100% - 48px));
+  min-height: 84px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.brand { text-decoration: none; font-weight: 750; letter-spacing: -0.04em; }
+.brand span { color: var(--accent); }
+nav { display: flex; gap: 28px; }
+nav a { color: var(--muted); font-size: 0.94rem; text-decoration: none; }
+nav a:hover, footer a:hover { color: var(--accent); }
+
+.intro {
+  min-height: 68vh;
+  padding: 100px 24px 120px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 45%, #f9eee8 0, #fffdfb 62%);
+}
+.eyebrow { margin: 0 0 20px; color: var(--accent); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+h1, h2 { margin: 0; letter-spacing: -0.055em; line-height: 1.08; }
+h1 { max-width: 850px; font-size: clamp(2.8rem, 7vw, 5.7rem); }
+.intro-copy { max-width: 520px; margin: 24px 0 32px; color: var(--muted); font-size: 1.08rem; line-height: 1.7; }
+.button { padding: 14px 24px; border-radius: 999px; background: var(--accent); color: white; font-weight: 650; text-decoration: none; transition: transform 160ms ease, background 160ms ease; }
+.button:hover { transform: translateY(-2px); background: #bd5945; }
+
+.about { width: min(680px, calc(100% - 48px)); margin: 0 auto; padding: 96px 0; text-align: center; }
+.about h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
+.about > p:last-child { margin: 20px auto 0; color: var(--muted); line-height: 1.8; }
+footer { padding: 36px 24px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 18px; background: #f7f1ed; }
+footer p { margin: 0; }
+footer a { color: var(--accent); font-weight: 700; }
+footer small { flex-basis: 100%; margin-top: 16px; color: var(--muted); text-align: center; }
+
+@media (max-width: 560px) {
+  .site-header { width: calc(100% - 32px); min-height: 72px; }
+  nav { gap: 14px; }
+  nav a { font-size: 0.82rem; }
+  .brand { font-size: 0.92rem; }
+  .intro { min-height: 64vh; padding-inline: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
