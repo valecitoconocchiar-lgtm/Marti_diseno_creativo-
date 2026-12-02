@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="32" fill="#fffaf6"/>
-  <circle cx="32" cy="32" r="29" fill="none" stroke="#d67b91" stroke-width="2"/>
-  <text x="28" y="43" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="39" fill="#ba6178">m</text>
-  <path d="M49 10l1.5 4.5L55 16l-4.5 1.5L49 22l-1.5-4.5L43 16l4.5-1.5z" fill="#365846"/>
-</svg>
